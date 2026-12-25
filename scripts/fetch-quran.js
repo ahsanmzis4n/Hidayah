@@ -21,3 +21,4 @@ const get = async id => {
   fs.writeFileSync('www/data/quran.json', JSON.stringify(surahs));
   console.log('Saved', count, 'ayahs');
 })();
+require('./fetch-names');

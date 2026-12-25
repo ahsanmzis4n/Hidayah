@@ -1,0 +1,20 @@
+:root{--g:#0f5c4d;--g2:#177258;--bg:#eef4f1;--card:#fff;--gold:#d9ab4a}
+body[data-th=laylah]{--g:#19204a;--g2:#38428a;--d:#0d1230}body[data-th=kiswah]{--g:#111;--g2:#8a6a22;--d:#000}body[data-th=fajr]{--g:#3c3f78;--g2:#76538c;--d:#25264c}
+body.dark{--bg:#071411;--card:#10251f}body.dark[data-th=laylah]{--bg:#0b0f27;--card:#171e45}body.dark[data-th=kiswah]{--bg:#000;--card:#161616}body.dark[data-th=fajr]{--bg:#17162b;--card:#26244a}
+body.dark h3,body.dark .big{color:var(--gold)}
+header{background:linear-gradient(165deg,var(--d),var(--g) 60%,var(--g2));border-radius:0 0 30px 30px;min-height:110px}
+header .art{display:none}
+header::after{content:'';position:absolute;right:0;bottom:0;width:190px;height:110px;opacity:.28;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 110' fill='%23ffe3a0'%3E%3Cpath d='M20 110V30l6-16 6 16v80zM162 110V30l6-16 6 16v80zM55 110V72C35 45 85 40 95 15c10 25 60 30 40 57v38z'/%3E%3C/svg%3E") bottom right no-repeat}
+.hero{text-align:center;padding-bottom:28px}.hero .count{font-size:46px;color:#ffe3a0}
+.card{border:1px solid rgba(217,171,74,.35);border-radius:22px}
+.strip{display:flex;gap:5px;margin-bottom:12px}.strip span{flex:1;text-align:center;font-size:11px;padding:8px 0;border-radius:30px;background:var(--card)}.strip b{display:block;font-size:12px}.strip .on{background:var(--gold);color:#10251f}
+.grid button{line-height:1.2}.grid i,.row>span:first-child{color:var(--gold)}.grid i{background:linear-gradient(var(--g2),var(--g));border-radius:50% 50% 16px 16px}
+svg.ic{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav{left:10px;right:10px;bottom:calc(8px + var(--bot));border-radius:30px;border:1px solid var(--gold);padding:6px}nav i{filter:none;opacity:1;height:25px}nav button{border-radius:22px;padding:4px 0}nav .on{background:var(--g);color:var(--gold)}
+button,a.card{transition:transform .1s}button:active,a.card:active{transform:scale(.96)}
+.in{animation:in .2s ease-out}@keyframes in{from{opacity:0;transform:translateX(14px)}}
+a.card{color:inherit;text-decoration:none}
+.art4{height:150px;border-radius:20px;overflow:hidden;background:linear-gradient(170deg,var(--d),var(--g2),#e7b866);margin-bottom:8px}.art4 img{width:100%;height:100%;object-fit:cover}
+.beads{display:block;width:100%;min-height:260px;border:0;background:none;font-size:64px;font-weight:700}.beads span{display:flex;justify-content:center;gap:4px;margin-top:20px}.beads u{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4b47a,#b86a34 55%,#4a220d)}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:8px}.names .card{text-align:center;border-radius:60px 60px 18px 18px;margin:0}.names .ar{text-align:center;font-size:26px}
+#map{height:260px;border-radius:22px;margin-bottom:10px}
