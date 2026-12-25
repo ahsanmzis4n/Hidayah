@@ -40,6 +40,7 @@ jobs:
         run: |
           if [ -n "$KEYSTORE" ]; then
             mkdir -p ~/.android && echo "$KEYSTORE" | base64 -d > ~/.android/debug.keystore
+          mkdir -p ~/.config/.android && cp ~/.android/debug.keystore ~/.config/.android/
           else
             echo "::warning::ANDROID_KEYSTORE_BASE64 is not set. Updates will not install over this APK."
           fi
